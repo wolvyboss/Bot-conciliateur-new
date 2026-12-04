@@ -183,11 +183,11 @@ Page path
                         <div class="form-group">
                             <div class="col-xs-12">
                                 <form method="post" action="jsp/site/Portal.jsp?page=appointmentsearch&amp;category=C_Conciliateur" style="display:inline-block">
-                                    <input name="to_date" value="10/12/2026" type="hidden">
+                                    <input name="to_date" value="11/12/2026" type="hidden">
                                     <button type="submit" class="btn btn-primary btn-sm" name="view_search">7 days</button>
                                 </form>
                                 <form method="post" action="jsp/site/Portal.jsp?page=appointmentsearch&amp;category=C_Conciliateur" style="display:inline-block">
-                                    <input name="to_date" value="17/12/2026" type="hidden">
+                                    <input name="to_date" value="18/12/2026" type="hidden">
                                     <button type="submit" class="btn btn-primary btn-sm" name="view_search">14 days</button>
                                 </form>
                             </div>
@@ -295,7 +295,7 @@ Page path
                                                         
                                                         <label for="document_type" class="col-xs-12">
                                                             <input checked class="checkbox" type="checkbox" name="days_of_week" value="2" />
-                                                            &nbsp;Tuesday (0)
+                                                            &nbsp;Tuesday (1)
                                                         </label>
                                                         
                                                         
@@ -307,13 +307,13 @@ Page path
                                                         
                                                         <label for="document_type" class="col-xs-12">
                                                             <input checked class="checkbox" type="checkbox" name="days_of_week" value="4" />
-                                                            &nbsp;Thursday (1)
+                                                            &nbsp;Thursday (0)
                                                         </label>
                                                         </div>
                                                         <div class="col-sm-6">
                                                         <label for="document_type" class="col-xs-12">
                                                             <input checked class="checkbox" type="checkbox" name="days_of_week" value="5" />
-                                                            &nbsp;Friday (1)
+                                                            &nbsp;Friday (0)
                                                         </label>
                                                         
                                                         
@@ -349,40 +349,21 @@ Page path
 								<h3 id="rdv_liste">First available appointments</h3>
 								<div class="nextAvailableAppointments">
                                     <div>
-                                        <div><h4>Conciliateur de justice - Rendez-vous pour un litige avec un particulier</h4></div>
-                                        <div>
-                                            <div>
-                                                    <p><!-- Address :  -->mairie du 9e Arrondissement, 75009 PARIS</p>
-                                                <p class="emphasize_default">Next available slots :</p>
-                                                <ul>
-                                                    <li>
-                                                        <a title="04 December 2026 11:20" href="https://rdvma09.apps.paris.fr/rdvma09/jsp/site/Portal.jsp?page=appointment&view=getViewAppointmentForm&id_form=28&starting_date_time=2026-12-04T11:20&anchor=step3&nbPlacesToTake=1" id="link_RendezVousMA09_28_appointment_first_slot">04 December 2026 11:20</a>
-                                                    </li>
-                                                </ul>
-                                                <p>0 other available slot(s).</p>
-                                                <!-- <p><span class="emphasize_default">Number of available slots :</span> 1 (Occupancy rate : 89%)</p> -->
-                                            </div>
-                                            <div>
-                                                <a id="link_RendezVousMA09_28_appointment_full_calendar" class="btn btn-primary btn-sm" href="https://rdvma09.apps.paris.fr/rdvma09/jsp/site/Portal.jsp?page=appointment&view=getViewAppointmentCalendar&id_form=28&nbPlacesToTake=1">View full schedule</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div>
                                         <div><h4>Conciliateur de justice - Rendez-vous pour un conseil</h4></div>
                                         <div>
                                             <div>
-                                                    <p><!-- Address :  -->mairie du 10e Arrondissement, 75010 PARIS</p>
+                                                    <p><!-- Address :  -->Mairie du 19e Arrondissement, 75019 PARIS</p>
                                                 <p class="emphasize_default">Next available slots :</p>
                                                 <ul>
                                                     <li>
-                                                        <a title="17 December 2026 11:30" href="https://rdvma10.apps.paris.fr/rdvma10/jsp/site/Portal.jsp?page=appointment&view=getViewAppointmentForm&id_form=28&starting_date_time=2026-12-17T11:30&anchor=step3&nbPlacesToTake=1" id="link_RendezVousMA10_28_appointment_first_slot">17 December 2026 11:30</a>
+                                                        <a title="15 December 2026 10:00" href="https://rdvma19.apps.paris.fr/rdvma19/jsp/site/Portal.jsp?page=appointment&view=getViewAppointmentForm&id_form=47&starting_date_time=2026-12-15T10:00&anchor=step3&nbPlacesToTake=1" id="link_RendezVousMA19_47_appointment_first_slot">15 December 2026 10:00</a>
                                                     </li>
                                                 </ul>
                                                 <p>0 other available slot(s).</p>
-                                                <!-- <p><span class="emphasize_default">Number of available slots :</span> 1 (Occupancy rate : 93%)</p> -->
+                                                <!-- <p><span class="emphasize_default">Number of available slots :</span> 1 (Occupancy rate : 96%)</p> -->
                                             </div>
                                             <div>
-                                                <a id="link_RendezVousMA10_28_appointment_full_calendar" class="btn btn-primary btn-sm" href="https://rdvma10.apps.paris.fr/rdvma10/jsp/site/Portal.jsp?page=appointment&view=getViewAppointmentCalendar&id_form=28&nbPlacesToTake=1">View full schedule</a>
+                                                <a id="link_RendezVousMA19_47_appointment_full_calendar" class="btn btn-primary btn-sm" href="https://rdvma19.apps.paris.fr/rdvma19/jsp/site/Portal.jsp?page=appointment&view=getViewAppointmentCalendar&id_form=47&nbPlacesToTake=1">View full schedule</a>
                                             </div>
                                         </div>
                                     </div>
@@ -416,27 +397,15 @@ Page path
         {
             "type": "appointment",
             "code": "appointment",
-            "url_base": "https://rdvma09.apps.paris.fr/rdvma09/",
-            "id": "RendezVousMA09_28_appointment",
-            "geojson": {"properties":{"address":"mairie du 9e Arrondissement, 75009 PARIS","icon":"appointmentslot-1/1-appointmentslot"},"type":"Feature","geometry":{"coordinates":[2.3414,48.8724],"type":"Point"}}
-        }
-        ,
-        {
-            "type": "appointment",
-            "code": "appointment",
-            "url_base": "https://rdvma10.apps.paris.fr/rdvma10/",
-            "id": "RendezVousMA10_28_appointment",
-            "geojson": {"properties":{"address":"mairie du 10e Arrondissement, 75010 PARIS","icon":"appointmentslot-1/1-appointmentslot"},"type":"Feature","geometry":{"coordinates":[2.3577,48.8718],"type":"Point"}}
+            "url_base": "https://rdvma19.apps.paris.fr/rdvma19/",
+            "id": "RendezVousMA19_47_appointment",
+            "geojson": {"properties":{"address":"Mairie du 19e Arrondissement, 75019 PARIS","icon":"appointmentslot-1/1-appointmentslot"},"type":"Feature","geometry":{"coordinates":[2.38192,48.8828],"type":"Point"}}
         }
     ];
     window.lutece_appointment_solrsearchapp_freePlaces = {
-        "RendezVousMA09_28_appointment": {
+        "RendezVousMA19_47_appointment": {
             "free": 1,
-            "total": 9
-        },
-        "RendezVousMA10_28_appointment": {
-            "free": 1,
-            "total": 14
+            "total": 24
         }
     }
     $(document).ready(function() {
